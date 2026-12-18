@@ -1,0 +1,29 @@
+@scope (.hero) {
+  :scope {
+    background-image: url("/images/torshov.jpg");
+    background-size: cover;
+    text-align: center;
+    padding: 7.5rem 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .title {
+    font-size: 2rem;
+    background-color: rgba(29, 53, 87, 1);
+    padding: 0.2em 0.5em;
+    border-radius: 9px;
+    margin-bottom: 1rem;
+  }
+
+  .subtitle {
+    font-size: 1.17rem;
+    font-weight: 700;
+    background-color: rgba(69, 123, 157, 1);
+    padding: 0.4em 2em;
+    border-radius: 9px;
+    max-width: 355px;
+  }
+}
