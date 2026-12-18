@@ -1,0 +1,49 @@
+@scope (.activities) {
+  :scope {
+    text-align: center;
+    background-color: rgba(241, 250, 238, 1);
+    color: rgba(29, 53, 87, 1);
+    padding: 2.43rem 0;
+  }
+
+  .section-title {
+    color: rgba(29, 53, 87, 1);
+    margin-bottom: 3.375rem;
+  }
+
+  .list {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 1100px;
+  }
+
+  @scope (.activity) {
+    :scope {
+      flex-basis: 30%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .img {
+      order: 0;
+      width: 50%;
+      border-radius: 50%;
+      margin-bottom: 1.375rem;
+    }
+
+    .activity-title {
+      order: 1;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .desc {
+      order: 2;
+    }
+  }
+}
