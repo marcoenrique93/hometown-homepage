@@ -1,0 +1,42 @@
+@scope (.guide) {
+  :scope {
+    text-align: center;
+    padding: 3.1rem 0;
+    color: rgba(29, 53, 87, 1);
+  }
+
+  .card {
+    background-color: rgba(168, 218, 220, 1);
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    padding: 1.43rem 0.81rem;
+  }
+
+  .img {
+    width: 100%;
+    flex-basis: 47.8%;
+    border-radius: 10px;
+  }
+
+  .details {
+    flex-basis: 50%;
+  }
+
+  .title {
+    font-size: 1.5rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .quote {
+    font-style: italic;
+    margin-bottom: 1.625rem;
+  }
+
+  .name {
+    font-weight: bold;
+  }
+}
